@@ -6,3 +6,4 @@ Welcome to the QRCodeX wiki! Here you'll find comprehensive documentation about 
 - [Basic Usage Examples](Basic-Usage)
 - [API Reference](API-Reference)
 - [Troubleshooting Guide](Troubleshooting)
+- [FAQ](FAQ)
