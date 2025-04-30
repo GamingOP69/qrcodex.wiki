@@ -13,6 +13,8 @@
 - File permission issues
 
 ## Solutions and Workarounds
-[Detailed solutions for each common issue]
+
+
+[NO KNOWN ISSUE TILL NOW]
 
 
